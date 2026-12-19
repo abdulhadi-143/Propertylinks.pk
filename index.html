@@ -1800,5 +1800,36 @@
     renderInsight(0);
     renderReview(0);
   </script>
+<script>
+(function(){
+  var cache={};
+  function mime(p){return p.endsWith('.mp4')?'video/mp4':p.endsWith('.webp')?'image/webp':'image/jpeg';}
+  function load(p){
+    if(cache[p]) return cache[p];
+    var b64path=p.replace(/^\.?\//,'').replace('assets/','assets-b64/')+'.b64';
+    cache[p]=fetch(b64path).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();}).then(function(t){
+      var bin=atob(t.replace(/\s/g,''));var bytes=new Uint8Array(bin.length);
+      for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+      return URL.createObjectURL(new Blob([bytes],{type:mime(p)}));
+    });
+    return cache[p];
+  }
+  function fix(el){
+    ['src','poster'].forEach(function(attr){
+      var v=el.getAttribute&&el.getAttribute(attr);
+      if(v&&/(^|\/)assets\/(img|video)\//.test(v)){
+        el.removeAttribute(attr);
+        load(v).then(function(u){el.setAttribute(attr,u);if(el.tagName==='VIDEO')el.load();}).catch(function(){});
+      }
+    });
+  }
+  function scan(root){(root.querySelectorAll?root.querySelectorAll('img,video,source'):[]).forEach(fix);}
+  scan(document);
+  new MutationObserver(function(ms){ms.forEach(function(m){
+    if(m.type==='attributes')fix(m.target);
+    m.addedNodes.forEach(function(n){if(n.nodeType===1){fix(n);scan(n);}});
+  });}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','poster']});
+})();
+</script>
 </body>
 </html>

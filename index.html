@@ -1,0 +1,1804 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Property Links Islamabad — Verified Real Estate &amp; Commercial Advisory</title>
+  <meta
+    name="description"
+    content="Property Links Islamabad (I-8 Markaz) — Zameen Titanium Plus real estate advisory since 2015. Verified homes, luxury apartments, and commercial offices across F-8, F-6, G-7, Blue Area, D-12, and I-8 Markaz."
+  />
+
+  <!-- Simple, Clean Real Estate Sans-Serif + Subtle Italic Editorial Accent (HOUSEN Style) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#496787',
+              dark: '#324A63',
+              darker: '#1E2E3F',
+              light: '#6E8093',
+              soft: '#DCE8F3',
+              tint: '#EDF2F7'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            accent: ['"Instrument Serif"', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html, body {
+      background-color: #FFFFFF;
+      color: #0F172A;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+      letter-spacing: -0.03em;
+    }
+
+    .font-italic-accent {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+
+    /* Ambient Drifting Sky Clouds */
+    @keyframes driftSlowA {
+      0% { transform: translate3d(-3%, 0, 0); }
+      50% { transform: translate3d(3%, -6px, 0); }
+      100% { transform: translate3d(-3%, 0, 0); }
+    }
+    @keyframes driftSlowB {
+      0% { transform: translate3d(4%, 0, 0); }
+      50% { transform: translate3d(-4%, 6px, 0); }
+      100% { transform: translate3d(4%, 0, 0); }
+    }
+    .cloud-a { animation: driftSlowA 20s ease-in-out infinite; will-change: transform; }
+    .cloud-b { animation: driftSlowB 26s ease-in-out infinite; will-change: transform; }
+
+    /* HOUSEN Architectural Pin Callouts */
+    .pin-card {
+      background: rgba(15, 23, 42, 0.42);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+    }
+
+    /* HOUSEN Full-Bleed Property Overlay Card */
+    .housen-prop-card {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+    .housen-prop-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 26px 55px -18px rgba(15, 23, 42, 0.25);
+    }
+
+    /* Dark Interactive Buy / Sell / Rent Rows */
+    .service-row {
+      position: relative;
+      transition: background-color 0.3s ease;
+    }
+    .service-row .row-bg-photo {
+      opacity: 0;
+      transform: scale(1.06);
+      transition: opacity 0.45s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .service-row:hover .row-bg-photo {
+      opacity: 0.26;
+      transform: scale(1);
+    }
+    .service-row .row-arrow {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .service-row:hover .row-arrow {
+      transform: translateX(12px);
+    }
+
+    /* HOUSEN Architectural Corner Brackets around Giant Footer Wordmark */
+    .bracket-box {
+      position: relative;
+    }
+    .bracket-corner {
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      border-color: rgba(255, 255, 255, 0.28);
+      pointer-events: none;
+    }
+
+    /* Crop small bottom watermark strip on Zameen thumbnails */
+    .crop-zameen {
+      object-fit: cover;
+      object-position: center 40%;
+      transform: scale(1.06);
+    }
+
+
+    /* PAGE 1: Sunset Skyline Intro + Window Pullback + Floating Cards */
+    .sunset-sky-bg {
+      background: linear-gradient(180deg, #4B67A1 0%, #8C88B6 36%, #E5A783 72%, #F5B170 100%);
+    }
+    .float-prop-card {
+      background: rgba(255, 255, 255, 0.96);
+      box-shadow: 0 22px 50px -12px rgba(7, 15, 30, 0.55);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+    }
+    .float-prop-card:hover {
+      box-shadow: 0 28px 65px -10px rgba(7, 15, 30, 0.72);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cloud-a, .cloud-b { animation: none; }
+      .housen-prop-card, .service-row .row-bg-photo, .service-row .row-arrow { transition: none; }
+    }
+  
+    /* Dynamic Listings & Testimonials Micro-Animations */
+    @keyframes gentleFloat {
+      0%, 100% { transform: translate3d(0, 0px, 0); }
+      50% { transform: translate3d(0, -6px, 0); }
+    }
+    @keyframes kenBurnsSlow {
+      0%, 100% { transform: scale(1.00); }
+      50% { transform: scale(1.07); }
+    }
+    @keyframes reviewMarquee {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+    @keyframes cardEnter {
+      from { opacity: 0; transform: translate3d(0, 26px, 0) scale(0.985); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    }
+    .listing-card-anim {
+      animation: cardEnter 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+    }
+    .listing-card-anim:hover {
+      transform: translate3d(0, -8px, 0) !important;
+      box-shadow: 0 24px 55px rgba(15, 23, 42, 0.22);
+    }
+    .listing-float-wrap {
+      animation: gentleFloat 6.8s ease-in-out infinite;
+      will-change: transform;
+    }
+    .listing-float-wrap:hover {
+      animation-play-state: paused;
+    }
+    .listing-kb-img {
+      animation: kenBurnsSlow 15s ease-in-out infinite;
+      will-change: transform;
+    }
+    .listing-card-anim:hover .listing-kb-img {
+      animation-play-state: paused;
+      transform: scale(1.09);
+    }
+    .review-fade-swap {
+      transition: opacity 0.32s ease, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .review-fade-out {
+      opacity: 0;
+      transform: translate3d(0, 10px, 0);
+    }
+    .review-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: reviewMarquee 32s linear infinite;
+      will-change: transform;
+    }
+    .review-marquee-shell:hover .review-marquee-track {
+      animation-play-state: paused;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .listing-float-wrap, .listing-kb-img, .review-marquee-track, .listing-card-anim {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 selection:bg-brand/15 selection:text-brand-darker">
+
+  <!-- MINIMAL STICKY WHITE HEADER (Large Unboxed Property Links Logo — Zero Duplicate Title Text) -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/85 backdrop-blur-md border-b border-slate-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Large Standalone Logo (Logo graphic already includes "Property Links") -->
+      <a href="#top" class="flex items-center shrink-0 focus:outline-none" aria-label="Property Links Islamabad">
+        <img
+          src="./assets/img/logo_trimmed.jpg"
+          alt="Property Links Islamabad"
+          class="h-14 sm:h-16 w-auto object-contain mix-blend-multiply"
+        />
+      </a>
+
+      <!-- HOUSEN-Style Floating Center Pill Nav -->
+      <nav class="hidden lg:flex items-center gap-1 bg-slate-100/90 border border-slate-200/80 px-2 py-1.5 rounded-full text-xs font-medium text-slate-600">
+        <a href="#top" class="px-3.5 py-1.5 rounded-full bg-white text-slate-950 font-semibold shadow-xs">• Home</a>
+        <a href="#listings" class="px-3.5 py-1.5 rounded-full hover:text-slate-950 transition-colors">Properties</a>
+        <a href="#trust" class="px-3.5 py-1.5 rounded-full hover:text-slate-950 transition-colors">Why Us</a>
+        <a href="#insights" class="px-3.5 py-1.5 rounded-full hover:text-slate-950 transition-colors">Insights</a>
+        <a href="#services" class="px-3.5 py-1.5 rounded-full hover:text-slate-950 transition-colors">Services</a>
+        <a href="#office" class="px-3.5 py-1.5 rounded-full hover:text-slate-950 transition-colors">I-8 Office</a>
+      </nav>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2.5">
+        <button
+          id="shortlistToggleBtn"
+          type="button"
+          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full border border-slate-300/80 bg-white hover:border-brand text-slate-700 text-xs font-semibold transition-colors"
+        >
+          <span class="text-rose-500">♥</span>
+          <span class="hidden sm:inline">Saved</span>
+          <span id="shortlistCountBadge" class="px-1.5 py-0.5 rounded-full bg-brand-tint text-brand-dark text-[11px] font-bold">0</span>
+        </button>
+
+        <a
+          href="https://wa.me/923325455261?text=Assalam-o-Alaikum%20Muhammad%20Ali%2C%20I%20would%20like%20to%20book%20a%20private%20consultation%20with%20Property%20Links%20Islamabad."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-5 py-2.5 rounded-full bg-brand hover:bg-brand-dark text-white text-xs font-semibold shadow-sm transition-colors"
+        >
+          Book Now ↗
+        </a>
+
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="lg:hidden w-9 h-9 rounded-full border border-slate-300 bg-white flex items-center justify-center text-slate-700"
+          aria-label="Open menu"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1 text-sm font-medium text-slate-700 shadow-lg">
+      <a href="#listings" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Featured Properties</a>
+      <a href="#trust" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Why Clients Trust Us</a>
+      <a href="#insights" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Smart Real Estate Insights</a>
+      <a href="#services" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Buy, Sell &amp; Rent</a>
+      <a href="#videos" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-slate-50">Video Tours</a>
+      <a href="#office" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-slate-50">I-8 Markaz Office</a>
+    </div>
+  </header>
+
+  <!-- 00 · PAGE 1: FAISAL MOSQUE ISLAMABAD DEPTH HERO ("PROPERTY LINKS ISLAMABAD" BEHIND PILLARS) -> CENTER-FIXED LOGO + 4 FLOATING CARDS -->
+  <section id="top" class="relative h-[155vh] bg-[#11223E]">
+    <div class="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center bg-[#10203A]">
+      <!-- Inner Viewport Frame (Shrinks smoothly into a panoramic framed view on scroll) -->
+      <div id="skylineFrame" class="relative w-full h-full overflow-hidden bg-[#142238] will-change-transform origin-center shadow-[0_30px_90px_rgba(0,0,0,0.65)]">
+        <!-- LAYER 0 (BACK): FULL GOLDEN-HOUR FAISAL MOSQUE ISLAMABAD PHOTOGRAPH -->
+        <img
+          id="faisalBgImg"
+          src="./assets/img/faisal_mosque_bg.webp"
+          alt="Faisal Mosque Islamabad at sunset"
+          class="pointer-events-none absolute inset-0 z-0 w-full h-full object-cover object-center will-change-transform"
+        />
+        <!-- Subtle top vignette for crisp typography contrast -->
+        <div class="pointer-events-none absolute inset-x-0 top-0 h-[36vh] z-[5] bg-gradient-to-b from-[#0D1A2D]/40 via-[#0D1A2D]/15 to-transparent"></div>
+
+        <!-- LAYER 1 (BEHIND THE 4 PILLARS OF FAISAL MOSQUE): GIANT "PROPERTY LINKS ISLAMABAD" TYPOGRAPHY -->
+        <div id="skylineHeadline" class="pointer-events-none absolute inset-x-0 top-[16%] sm:top-[17%] z-10 flex flex-col items-center justify-center px-4 select-none will-change-transform text-center">
+          <h1 class="font-display font-bold text-white text-[8.2vw] sm:text-[7.4vw] leading-[0.98] tracking-[0.07em] uppercase drop-shadow-[0_12px_36px_rgba(12,24,42,0.38)]">
+            PROPERTY LINKS
+          </h1>
+          <span class="font-display font-semibold text-white/95 text-[3.4vw] sm:text-[2.5vw] tracking-[0.42em] pl-[0.42em] uppercase mt-1 sm:mt-2 drop-shadow-[0_6px_22px_rgba(12,24,42,0.42)]">
+            ISLAMABAD
+          </span>
+        </div>
+
+        <!-- LAYER 2 (IN FRONT OF THE TEXT): PIXEL-ALIGNED FAISAL MOSQUE PILLARS & ROOF CUTOUT -->
+        <img
+          id="skylineSilhouettes"
+          src="./assets/img/faisal_mosque_fg.webp"
+          alt=""
+          aria-hidden="true"
+          class="pointer-events-none absolute inset-0 z-20 w-full h-full object-cover object-center will-change-transform"
+        />
+
+        <!-- Bottom-Left & Bottom-Right Editorial Chips (Fade cleanly as you begin scrolling) -->
+        <div id="skylineMetaRow" class="absolute inset-x-5 sm:inset-x-10 bottom-8 sm:bottom-10 z-30 flex flex-col sm:flex-row sm:items-end justify-between gap-4 will-change-transform">
+          <a href="#videos" class="inline-flex items-center gap-3 group self-start">
+            <span class="w-12 h-9 rounded-lg overflow-hidden border border-white/40 bg-slate-900 relative flex items-center justify-center shadow-lg">
+              <img src="./assets/img/f8_2_70cr_01.webp" alt="Property Links Tour" class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform" />
+              <span class="absolute text-white text-[10px]">▶</span>
+            </span>
+            <div class="text-white text-left">
+              <div class="text-xs font-bold leading-tight drop-shadow">Build Your Future</div>
+              <div class="text-[11px] text-white/85 drop-shadow">Watch Islamabad Tours</div>
+            </div>
+          </a>
+
+          <p class="hidden sm:block text-[11px] sm:text-xs text-white/95 max-w-xs text-right leading-relaxed drop-shadow-[0_2px_10px_rgba(0,0,0,0.55)]">
+            Islamabad’s verified residential &amp; commercial advisory—Zameen Titanium Plus since 2015.
+          </p>
+        </div>
+
+        <!-- Subtle Panoramic Window Mullion Lines (Fade in during pullback) -->
+        <div id="windowMullions" class="pointer-events-none absolute inset-0 z-30 grid grid-cols-3 border-[10px] border-[#132542]/85 opacity-0 will-change-transform">
+          <div class="border-r border-[#132542]/40"></div>
+          <div class="border-r border-[#132542]/40"></div>
+          <div></div>
+        </div>
+      </div>
+
+      <!-- 4 FLOATING PROPERTY CARDS SLIDING IN AROUND THE PANORAMIC WINDOW (Exact Reference 00:11–00:13!) -->
+      <!-- Top-Left Card -->
+      <div
+        id="floatCardTL"
+        onclick="openPropertyModal(0)"
+        class="hidden md:block float-prop-card cursor-pointer absolute left-6 xl:left-12 top-24 z-40 w-56 xl:w-64 rounded-2xl p-2.5 will-change-transform"
+        style="opacity:0; transform:translate3d(-120px,0,0);"
+      >
+        <div class="aspect-[16/10] rounded-xl overflow-hidden bg-slate-100">
+          <img src="./assets/img/f8_2_70cr_01.webp" alt="F-8/2 2 Kanal House" class="w-full h-full object-cover" />
+        </div>
+        <div class="pt-2.5 px-1">
+          <div class="flex items-center justify-between gap-1">
+            <span class="font-display text-xs font-bold text-slate-900 truncate">F-8/2 2-Kanal House</span>
+            <span class="text-[11px] font-extrabold text-brand shrink-0">PKR 70 Cr</span>
+          </div>
+          <div class="text-[10px] text-slate-500 mt-0.5">7 Bed · 7 Bath · CDA Transfer</div>
+        </div>
+      </div>
+
+      <!-- Bottom-Left Card -->
+      <div
+        id="floatCardBL"
+        onclick="openPropertyModal(1)"
+        class="hidden md:block float-prop-card cursor-pointer absolute left-10 xl:left-20 bottom-12 z-40 w-56 xl:w-64 rounded-2xl p-2.5 will-change-transform"
+        style="opacity:0; transform:translate3d(-120px,0,0);"
+      >
+        <div class="aspect-[16/10] rounded-xl overflow-hidden bg-slate-100">
+          <img src="./assets/img/g7_25cr_01.webp" alt="G-7 Corner Plaza" class="w-full h-full object-cover" />
+        </div>
+        <div class="pt-2.5 px-1">
+          <div class="flex items-center justify-between gap-1">
+            <span class="font-display text-xs font-bold text-slate-900 truncate">G-7 Corner Plaza</span>
+            <span class="text-[11px] font-extrabold text-brand shrink-0">PKR 25 Cr</span>
+          </div>
+          <div class="text-[10px] text-slate-500 mt-0.5">4-Side Open · 1,440 sq ft · CDA</div>
+        </div>
+      </div>
+
+      <!-- Top-Right Card -->
+      <div
+        id="floatCardTR"
+        onclick="openPropertyModal(2)"
+        class="hidden md:block float-prop-card cursor-pointer absolute right-6 xl:right-12 top-24 z-40 w-56 xl:w-64 rounded-2xl p-2.5 will-change-transform"
+        style="opacity:0; transform:translate3d(120px,0,0);"
+      >
+        <div class="aspect-[16/10] rounded-xl overflow-hidden bg-slate-100">
+          <img src="./assets/img/moi_14_5cr_01.webp" alt="Mall of Islamabad Apartment" class="w-full h-full object-cover" />
+        </div>
+        <div class="pt-2.5 px-1">
+          <div class="flex items-center justify-between gap-1">
+            <span class="font-display text-xs font-bold text-slate-900 truncate">Mall of Islamabad</span>
+            <span class="text-[11px] font-extrabold text-brand shrink-0">PKR 14.5 Cr</span>
+          </div>
+          <div class="text-[10px] text-slate-500 mt-0.5">3 Bed · 3,444 sq ft · Blue Area</div>
+        </div>
+      </div>
+
+      <!-- Bottom-Right Card -->
+      <div
+        id="floatCardBR"
+        onclick="openPropertyModal(3)"
+        class="hidden md:block float-prop-card cursor-pointer absolute right-10 xl:right-20 bottom-12 z-40 w-56 xl:w-64 rounded-2xl p-2.5 will-change-transform"
+        style="opacity:0; transform:translate3d(120px,0,0);"
+      >
+        <div class="aspect-[16/10] rounded-xl overflow-hidden bg-slate-100">
+          <img src="./assets/img/f6_1_house_rent_01.jpg" alt="F-6/1 Furnished Residence" class="w-full h-full object-cover" />
+        </div>
+        <div class="pt-2.5 px-1">
+          <div class="flex items-center justify-between gap-1">
+            <span class="font-display text-xs font-bold text-slate-900 truncate">F-6/1 Residence</span>
+            <span class="text-[11px] font-extrabold text-emerald-700 shrink-0">15.74 L/mo</span>
+          </div>
+          <div class="text-[10px] text-slate-500 mt-0.5">5 Bed · Furnished · Executive Lease</div>
+        </div>
+      </div>
+
+      <!-- Scroll Prompt on Page 1 -->
+      <div id="skylineScrollHint" class="pointer-events-none absolute bottom-5 z-40 px-3.5 py-1.5 rounded-full bg-white/85 text-slate-800 text-[11px] font-semibold shadow-sm transition-opacity duration-300">
+        Scroll to explore Islamabad ↓
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 · PAGE 2: SCROLL-DRIVEN SKY, CLOUDS, HOUSEN PIN CALLOUTS & PHOTO-MASKED LOGO PORTAL -->
+  <section id="cloudPortal" class="relative h-[185vh] bg-gradient-to-b from-[#6FAEDB] via-[#A9D2EE] to-[#FFFFFF]">
+    <div class="sticky top-0 h-screen w-full overflow-hidden flex flex-col items-center justify-center">
+      <!-- Daylight Sky Gradient -->
+      <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#69A9D8] via-[#A6D1EE] to-[#E6F2FA]"></div>
+
+      <!-- Drifting Volumetric Cloud Banks -->
+      <div id="cloudBankLeft" class="pointer-events-none absolute -left-[12%] bottom-[8%] w-[75vw] max-w-[950px] z-20 will-change-transform">
+        <svg class="cloud-a w-full h-auto opacity-95" viewBox="0 0 900 380" fill="none">
+          <defs><filter id="blurL" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="20" /></filter></defs>
+          <g filter="url(#blurL)">
+            <ellipse cx="220" cy="230" rx="200" ry="95" fill="#FFFFFF" />
+            <ellipse cx="420" cy="185" rx="220" ry="118" fill="#FFFFFF" />
+            <ellipse cx="620" cy="240" rx="190" ry="92" fill="#F8FBFE" />
+            <ellipse cx="380" cy="285" rx="290" ry="85" fill="#FFFFFF" />
+          </g>
+        </svg>
+      </div>
+
+      <div id="cloudBankRight" class="pointer-events-none absolute -right-[12%] bottom-[6%] w-[75vw] max-w-[950px] z-20 will-change-transform">
+        <svg class="cloud-b w-full h-auto opacity-95" viewBox="0 0 900 380" fill="none">
+          <defs><filter id="blurR" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="22" /></filter></defs>
+          <g filter="url(#blurR)">
+            <ellipse cx="260" cy="235" rx="210" ry="96" fill="#F8FBFE" />
+            <ellipse cx="480" cy="180" rx="230" ry="120" fill="#FFFFFF" />
+            <ellipse cx="690" cy="238" rx="185" ry="90" fill="#FFFFFF" />
+            <ellipse cx="460" cy="290" rx="295" ry="88" fill="#FFFFFF" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- PHASE A: Hero Headline + Flagship House with HOUSEN Floating Architectural Pin Callouts -->
+      <div id="heroPhaseA" class="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-8 pt-20 flex flex-col items-center text-center will-change-transform">
+        <h1 class="font-display font-semibold text-slate-950 text-4xl sm:text-6xl lg:text-[66px] leading-[1.05] tracking-[-0.04em]">
+          Find What <span class="font-italic-accent font-normal text-brand-darker">Moves You</span>
+        </h1>
+        <p class="mt-3 text-sm sm:text-base text-slate-800/85 max-w-xl">
+          Verified Islamabad homes, Blue Area residences &amp; I-8 Markaz corporate offices—guided by Principal Muhammad Ali since 2015.
+        </p>
+        <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
+          <a href="#listings" class="px-6 py-2.5 rounded-full bg-slate-950 hover:bg-brand text-white text-xs sm:text-sm font-semibold shadow-md transition-colors">
+            Explore Properties ↗
+          </a>
+          <a href="#office" class="px-5 py-2.5 rounded-full bg-white/85 hover:bg-white text-slate-900 text-xs sm:text-sm font-semibold border border-white shadow-xs transition-colors">
+            I-8 Markaz Desk
+          </a>
+        </div>
+
+        <!-- Flagship House Frame with HOUSEN Interactive Pin Callouts -->
+        <div id="heroHouseCard" class="relative mt-7 sm:mt-9 w-full max-w-4xl rounded-t-3xl overflow-hidden shadow-[0_28px_70px_rgba(15,23,42,0.3)] border border-white/60 bg-slate-900 aspect-[16/9] will-change-transform">
+          <img
+            src="./assets/img/f8_2_70cr_01.webp"
+            alt="Property Links Islamabad 2 Kanal Designer House in F-8/2"
+            class="w-full h-full object-cover object-center"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-transparent to-transparent"></div>
+
+          <!-- HOUSEN Pin Callout 1 (Left) -->
+          <div class="hidden md:flex items-center gap-2.5 absolute left-6 bottom-16 z-20">
+            <div class="pin-card rounded-xl px-3.5 py-2.5 text-left max-w-[205px] text-white">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-sky-200">F-8/2 · CDA Transfer</div>
+              <div class="text-[11px] leading-snug text-white/95 mt-0.5">2-Kanal triple-storey designer elevation with solar system &amp; elevator.</div>
+            </div>
+            <div class="w-8 h-[1px] bg-white/75"></div>
+            <div class="w-2.5 h-2.5 rounded-full bg-white ring-4 ring-white/30"></div>
+          </div>
+
+          <!-- HOUSEN Pin Callout 2 (Right) -->
+          <div class="hidden md:flex items-center gap-2.5 absolute right-6 top-12 z-20">
+            <div class="w-2.5 h-2.5 rounded-full bg-white ring-4 ring-white/30"></div>
+            <div class="w-8 h-[1px] bg-white/75"></div>
+            <div class="pin-card rounded-xl px-3.5 py-2.5 text-left max-w-[195px] text-white">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-sky-200">Direct Advisory</div>
+              <div class="text-[11px] leading-snug text-white/95 mt-0.5">Zameen Titanium Plus since 2015 · 282 active Islamabad listings.</div>
+            </div>
+          </div>
+
+          <!-- Bottom Bar Inside Hero Photo -->
+          <div class="absolute inset-x-5 bottom-4 z-20 flex items-center justify-between text-white text-xs">
+            <span class="font-semibold tracking-wider uppercase text-[10px] sm:text-xs text-white/90">
+              WE REPRESENT ISLAMABAD’S FINEST PROPERTIES
+            </span>
+            <div class="hidden sm:flex items-center gap-2">
+              <a href="https://www.tiktok.com/@propertylinks1947" target="_blank" rel="noopener noreferrer" class="w-7 h-7 rounded-full bg-white/20 hover:bg-white hover:text-slate-950 backdrop-blur-md flex items-center justify-center text-[10px] font-bold transition-colors">TT</a>
+              <a href="https://www.instagram.com/propertylinks.pk" target="_blank" rel="noopener noreferrer" class="w-7 h-7 rounded-full bg-white/20 hover:bg-white hover:text-slate-950 backdrop-blur-md flex items-center justify-center text-[10px] font-bold transition-colors">IG</a>
+              <a href="https://www.facebook.com/PropertyLinks01" target="_blank" rel="noopener noreferrer" class="w-7 h-7 rounded-full bg-white/20 hover:bg-white hover:text-slate-950 backdrop-blur-md flex items-center justify-center text-[10px] font-bold transition-colors">FB</a>
+              <a href="https://www.linkedin.com/company/propertylinks" target="_blank" rel="noopener noreferrer" class="w-7 h-7 rounded-full bg-white/20 hover:bg-white hover:text-slate-950 backdrop-blur-md flex items-center justify-center text-[10px] font-bold transition-colors">IN</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHASE B: PHOTO MASKED INSIDE THE GIANT PROPERTY LINKS LOGO IN THE CLOUDS -->
+      <div
+        id="heroLogoMaskStage"
+        class="pointer-events-none absolute inset-0 z-30 flex flex-col items-center justify-center px-4 will-change-transform"
+        style="opacity: 0; transform: scale(0.86);"
+      >
+        <div class="w-full max-w-5xl mx-auto flex flex-col items-center">
+          <svg viewBox="0 0 1100 265" class="w-full h-auto drop-shadow-[0_18px_40px_rgba(30,46,63,0.22)]" role="img" aria-label="Property Links Islamabad">
+            <defs>
+              <clipPath id="plLogoTextClip">
+                <text x="550" y="114" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="116" letter-spacing="-4">PROPERTY</text>
+                <text x="550" y="226" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="116" letter-spacing="8">LINKS</text>
+              </clipPath>
+            </defs>
+            <image
+              href="./assets/img/f8_2_70cr_01.webp"
+              x="0"
+              y="0"
+              width="1100"
+              height="320"
+              preserveAspectRatio="xMidYMid slice"
+              clip-path="url(#plLogoTextClip)"
+            />
+          </svg>
+          <div class="mt-2 flex items-center gap-3">
+            <img src="./assets/img/logo_trimmed.jpg" alt="Property Links Emblem" class="h-10 sm:h-12 w-auto object-contain mix-blend-multiply opacity-95" />
+            <span class="font-display font-bold text-lg sm:text-2xl tracking-[-0.02em] text-brand-darker">
+              Islamabad Real Estate
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pointer-events-none absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-white via-white/85 to-transparent z-30"></div>
+
+      <div id="scrollHint" class="pointer-events-none absolute bottom-6 z-40 px-3.5 py-1.5 rounded-full bg-white/85 border border-slate-200 text-[11px] font-semibold text-slate-600 shadow-xs transition-opacity duration-300">
+        Scroll down to enter ↓
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · HOUSEN FEATURED PROPERTIES (Pure White + Full-Bleed Rounded Architectural Overlay Cards) -->
+  <section id="listings" class="py-20 sm:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <!-- Header Matching HOUSEN Image 2 -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <h2 class="font-display text-4xl sm:text-5xl font-semibold text-slate-950 leading-[1.05]">
+            Featured<br />
+            <span class="font-italic-accent text-5xl sm:text-6xl text-brand-darker">Properties</span>
+          </h2>
+        </div>
+
+        <div class="max-w-sm space-y-4">
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Discover CDA-verified homes, Blue Area luxury apartments, and I-8 Markaz corporate offices curated directly by Property Links.
+          </p>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-filter="all" class="filter-pill px-4 py-2 rounded-full text-xs font-semibold bg-brand text-white transition-all">All (9)</button>
+            <button type="button" data-filter="sale" class="filter-pill px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-brand-soft hover:text-brand-darker transition-all">Sale (5)</button>
+            <button type="button" data-filter="rent" class="filter-pill px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-brand-soft hover:text-brand-darker transition-all">Rent (4)</button>
+            <button type="button" data-filter="commercial" class="filter-pill px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-brand-soft hover:text-brand-darker transition-all">Commercial (4)</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search + Sort Strip -->
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-7 pb-4 border-b border-slate-100">
+        <div class="text-xs text-slate-500">
+          Showing <strong id="resultCount" class="text-slate-900">9</strong> verified Islamabad properties
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <input
+            id="keywordInput"
+            type="text"
+            placeholder="Search sector (F-8, D-12, I-8, G-7...)"
+            class="h-9 px-4 rounded-full border border-slate-200 bg-slate-50 focus:bg-white text-xs text-slate-800 focus:outline-none focus:border-brand w-52 sm:w-60"
+          />
+          <select id="sortSelect" class="h-9 px-3.5 rounded-full border border-slate-200 bg-white text-xs font-semibold text-slate-700 focus:outline-none focus:border-brand">
+            <option value="featured">Sort: Featured</option>
+            <option value="price_desc">Price: High to Low</option>
+            <option value="price_asc">Price: Low to High</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- HOUSEN Full-Bleed Architectural Overlay Cards Grid -->
+      <div id="listingsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <div id="emptyState" class="hidden py-12 text-center border border-slate-200 rounded-2xl">
+        <p class="text-sm font-semibold text-slate-800">No properties match your filter.</p>
+        <button type="button" onclick="resetFilters()" class="mt-3 px-4 py-2 rounded-full bg-brand text-white text-xs font-semibold">Show All 9 Listings</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · HOUSEN BLACK STATS BAND ("Building Spaces That Tell Stories." — Image 2 & 3) -->
+  <section class="py-20 sm:py-28 bg-[#060709] text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 flex flex-col justify-between h-full space-y-8">
+          <h2 class="font-display text-4xl sm:text-5xl font-semibold text-white leading-[1.08]">
+            Building Spaces<br />
+            That Tell <span class="font-italic-accent text-5xl sm:text-6xl font-normal text-brand-soft">Stories.</span>
+          </h2>
+          <div class="space-y-4 max-w-xs">
+            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+              We blend verified CDA due diligence, local Islamabad market depth, and transparent closing to connect clients with spaces they love.
+            </p>
+            <a
+              href="https://www.zameen.com/agents/Islamabad/Property_Links-159462/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand hover:bg-brand-light text-white text-xs font-semibold transition-colors"
+            >
+              Zameen Profile ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- 4 Outlined Minimalist Stat Cards (Exact HOUSEN Image 2 & 3 Look, 100% Real Verified Data) -->
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="rounded-2xl border border-white/12 p-7 flex flex-col justify-between min-h-[185px] hover:border-white/25 transition-colors">
+            <div class="font-italic-accent text-5xl sm:text-6xl text-white">282</div>
+            <div class="mt-6">
+              <div class="text-sm font-semibold text-white">Active Zameen Listings</div>
+              <p class="text-xs text-slate-400 mt-1">217 active rentals &amp; 65 verified properties for sale across Islamabad.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/12 p-7 flex flex-col justify-between min-h-[185px] hover:border-white/25 transition-colors">
+            <div class="font-italic-accent text-5xl sm:text-6xl text-white">11+</div>
+            <div class="mt-6">
+              <div class="text-sm font-semibold text-white">Years Experience</div>
+              <p class="text-xs text-slate-400 mt-1">Zameen Titanium Plus partner serving Islamabad clients since 2015.</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/12 p-7 flex flex-col justify-between min-h-[185px] hover:border-white/25 transition-colors">
+            <div class="font-italic-accent text-5xl sm:text-6xl text-white">4.8★</div>
+            <div class="mt-6">
+              <div class="text-sm font-semibold text-white">Verified Google Rating</div>
+              <p class="text-xs text-slate-400 mt-1">16 public Google Business Profile reviews (14 five-star, 1 four-star, 1 one-star).</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-white/12 p-7 flex flex-col justify-between min-h-[185px] hover:border-white/25 transition-colors">
+            <div class="font-italic-accent text-5xl sm:text-6xl text-white">6.1K+</div>
+            <div class="mt-6">
+              <div class="text-sm font-semibold text-white">TikTok Community</div>
+              <p class="text-xs text-slate-400 mt-1">On-ground walkthroughs &amp; direct market Q&amp;A plus 464 YouTube tours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · HOUSEN STAGGERED "WHY CLIENTS TRUST US" SECTION (Image 3) -->
+  <section id="trust" class="py-20 sm:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <h2 class="font-display text-4xl sm:text-5xl font-semibold text-slate-950 leading-[1.08]">
+          Why <span class="font-italic-accent text-5xl sm:text-6xl font-normal text-brand-darker">Clients</span><br />
+          Trust Us
+        </h2>
+        <div class="max-w-xs space-y-4">
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Our mission is simple: make your Islamabad property journey transparent, CDA-verified, and smooth from valuation to closing.
+          </p>
+          <a href="#office" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-soft hover:bg-brand text-brand-darker hover:text-white text-xs font-semibold transition-colors">
+            Visit I-8 Office ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Staggered 3-Column Photo Editorial Grid (/01, /02, /03 — Exact HOUSEN Image 3 Composition) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7 items-start">
+        <div class="md:mt-14 space-y-3">
+          <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-slate-100">
+            <img src="./assets/img/office_interior_i8_02.jpg" alt="Direct Principal Guidance at Property Links I-8 Markaz" class="w-full h-full object-cover" />
+          </div>
+          <div class="flex items-center justify-between pt-1">
+            <h3 class="font-display text-base font-bold text-slate-950">Direct Principal Guidance</h3>
+            <span class="text-xs font-semibold text-slate-400">/01</span>
+          </div>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            Work directly with Principal Muhammad Ali from Ahmed Center, I-8 Markaz—no middlemen or conflicting quotes.
+          </p>
+        </div>
+
+        <div class="md:mt-7 space-y-3">
+          <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-slate-100">
+            <img src="./assets/img/f8_2_70cr_gallery_01.webp" alt="Verified CDA Listings in Islamabad" class="w-full h-full object-cover" />
+          </div>
+          <div class="flex items-center justify-between pt-1">
+            <h3 class="font-display text-base font-bold text-slate-950">Verified CDA Listings</h3>
+            <span class="text-xs font-semibold text-slate-400">/02</span>
+          </div>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            Curated F-8/2, F-6/1, G-7, Blue Area, D-12 &amp; I-8 Markaz properties with clear commission &amp; transfer terms.
+          </p>
+        </div>
+
+        <div class="space-y-3">
+          <div class="rounded-2xl overflow-hidden aspect-[4/3] bg-slate-100">
+            <img src="./assets/img/office_exterior_i8_01.jpg" alt="Property Links I-8 Markaz Islamabad Headquarters" class="w-full h-full object-cover" />
+          </div>
+          <div class="flex items-center justify-between pt-1">
+            <h3 class="font-display text-base font-bold text-slate-950">On-Site Tours &amp; Overseas Desk</h3>
+            <span class="text-xs font-semibold text-slate-400">/03</span>
+          </div>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            464 YouTube walkthroughs and live WhatsApp video visits tailored for local &amp; overseas Pakistani buyers.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · HOUSEN INTERACTIVE FULL-BLEED "SMART REAL ESTATE INSIGHTS" CAROUSEL (Exact Image 4!) -->
+  <section id="insights" class="py-12 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="relative rounded-[28px] overflow-hidden bg-slate-900 min-h-[460px] sm:min-h-[540px] shadow-2xl flex flex-col justify-end">
+        <!-- Active Full-Bleed Slide Image -->
+        <img
+          id="insightMainImg"
+          src="./assets/img/f8_2_70cr_gallery_03.webp"
+          alt="Islamabad Property Spotlight"
+          class="absolute inset-0 w-full h-full object-cover transition-all duration-700"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-slate-950/15"></div>
+
+        <!-- Bottom Interactive Overlay Bar (Exact HOUSEN Image 4 Layout) -->
+        <div class="relative z-10 p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+          <!-- Left Title + Counter -->
+          <div class="lg:col-span-5 text-white space-y-2.5">
+            <h2 class="font-display text-3xl sm:text-4xl font-semibold leading-tight">
+              Smart Real Estate <span class="font-italic-accent text-4xl sm:text-5xl font-normal text-brand-soft">Insights</span>
+            </h2>
+            <div id="insightSlideTitle" class="text-sm font-bold text-sky-200"></div>
+            <p id="insightSlideDesc" class="text-xs sm:text-sm text-white/80 leading-relaxed max-w-md"></p>
+            <div class="pt-2 flex items-center gap-4">
+              <span id="insightCounter" class="font-display text-sm font-bold text-white">1/5</span>
+              <button id="insightOpenBtn" type="button" onclick="openPropertyModal(0)" class="text-xs font-semibold text-white underline underline-offset-4 hover:text-sky-200">
+                Inspect Listing ↗
+              </button>
+            </div>
+          </div>
+
+          <!-- Middle Clickable Preview Thumbnails -->
+          <div id="insightThumbs" class="lg:col-span-5 flex items-center gap-3 overflow-x-auto pb-1"></div>
+
+          <!-- Right Prev / Next Circular Controls -->
+          <div class="lg:col-span-2 flex items-center lg:justify-end gap-2.5">
+            <button
+              type="button"
+              onclick="stepInsight(-1)"
+              aria-label="Previous slide"
+              class="w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 backdrop-blur-md border border-white/25 text-white flex items-center justify-center transition-colors"
+            >
+              ←
+            </button>
+            <button
+              type="button"
+              onclick="stepInsight(1)"
+              aria-label="Next slide"
+              class="w-11 h-11 rounded-full bg-brand hover:bg-brand-light text-white flex items-center justify-center shadow-lg transition-colors"
+            >
+              →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- "OUR CLIENTS SPEAK BOLDLY." REVIEW BAR RIGHT BELOW (Exact HOUSEN Image 4 Bottom) -->
+      <div id="reviews" class="mt-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-4 space-y-4">
+          <h2 class="font-display text-4xl sm:text-5xl font-semibold text-slate-950 leading-[1.08]">
+            Our Clients<br />
+            Speak <span class="font-italic-accent text-5xl sm:text-6xl font-normal text-brand-darker">Boldly.</span>
+          </h2>
+          <p class="text-xs text-slate-500">
+            4.8 ★ across 16 verified Google Business Profile reviews (showing 5 public excerpts).
+          </p>
+          <div class="flex items-center gap-2.5 pt-1">
+            <button type="button" onclick="stepReview(-1)" aria-label="Previous review" class="w-10 h-10 rounded-full bg-slate-950 hover:bg-brand text-white flex items-center justify-center transition-colors">↑</button>
+            <button type="button" onclick="stepReview(1)" aria-label="Next review" class="w-10 h-10 rounded-full border border-slate-300 hover:border-brand text-slate-700 flex items-center justify-center transition-colors">↓</button>
+            <span id="reviewCounter" class="text-xs font-semibold text-slate-400 ml-2">1 / 5</span>
+          </div>
+        </div>
+
+        <div id="reviewSpotlightCard" class="lg:col-span-8 relative overflow-hidden bg-[#F6F8FA] rounded-2xl border border-slate-200 p-7 sm:p-9 flex flex-col justify-between min-h-[225px] shadow-xs">
+          <!-- Animated auto-advance progress bar -->
+          <div class="absolute inset-x-0 top-0 h-1 bg-slate-200/80">
+            <div id="reviewProgressBar" class="h-full bg-brand w-0 transition-[width] duration-100 ease-linear"></div>
+          </div>
+          <div id="reviewSwapWrap" class="review-fade-swap">
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-amber-500 text-sm tracking-widest">★★★★★</div>
+              <span class="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                Verified Client
+              </span>
+            </div>
+            <p id="activeReviewText" class="font-display text-lg sm:text-2xl text-slate-900 leading-relaxed font-medium"></p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-200 flex items-center justify-between text-xs">
+            <span id="activeReviewAuthor" class="font-bold text-slate-950"></span>
+            <a
+              href="https://www.google.com/maps/place/Property+Links/@33.6691793,73.0742939,17z/data=!3m1!4b1!4m6!3m5!1s0x38df9545630443f3:0x235e9a406090d337!8m2!3d33.6691793!4d73.0742939!16s%2Fg%2F11xdz1hg3"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-semibold text-brand hover:underline"
+            >
+              Verify on Google Maps ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Continuous Gliding Verified Reviews Ticker (Dynamic motion, pauses on hover) -->
+      <div class="review-marquee-shell mt-8 relative overflow-hidden py-2 [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+        <div id="reviewMarqueeTrack" class="review-marquee-track gap-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 · PITCH-BLACK GIANT BUY / SELL / RENT INTERACTIVE ROWS -->
+  <section id="services" class="py-20 sm:py-24 bg-[#060709] text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+        <span class="text-xs font-medium text-slate-500">• SERVICES</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-semibold text-white text-left sm:text-center flex-1">
+          How Property Links <span class="font-italic-accent font-normal text-brand-soft">Helps You</span>
+        </h2>
+        <span class="hidden sm:block text-xs text-slate-500">I-8 Markaz · Islamabad</span>
+      </div>
+
+      <div class="border-y border-white/12 divide-y divide-white/12">
+        <a href="#listings" onclick="applyPurposeFilter('sale')" class="service-row group block py-9 sm:py-12 px-2 sm:px-6 overflow-hidden">
+          <img src="./assets/img/f8_2_70cr_01.webp" alt="" class="row-bg-photo pointer-events-none absolute inset-0 w-full h-full object-cover" />
+          <div class="relative z-10 grid grid-cols-12 items-center gap-4">
+            <div class="col-span-12 md:col-span-4 flex items-start gap-4">
+              <span class="text-xs text-slate-500 font-semibold pt-1">01</span>
+              <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xs">Buy CDA-verified homes in F-8/2 &amp; D-12, Blue Area apartments, and G-7 commercial plazas.</p>
+            </div>
+            <div class="col-span-9 md:col-span-6 md:text-center">
+              <span class="font-display font-semibold text-5xl sm:text-7xl tracking-[-0.04em] text-white">Buy</span>
+            </div>
+            <div class="col-span-3 md:col-span-2 flex justify-end">
+              <span class="row-arrow text-3xl font-light text-white/80 group-hover:text-white">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://wa.me/923325455261?text=Assalam-o-Alaikum%20Muhammad%20Ali%2C%20I%20would%20like%20to%20list%20and%20sell%20my%20property%20in%20Islamabad." target="_blank" rel="noopener noreferrer" class="service-row group block py-9 sm:py-12 px-2 sm:px-6 overflow-hidden">
+          <img src="./assets/img/moi_14_5cr_01.webp" alt="" class="row-bg-photo pointer-events-none absolute inset-0 w-full h-full object-cover" />
+          <div class="relative z-10 grid grid-cols-12 items-center gap-4">
+            <div class="col-span-12 md:col-span-4 flex items-start gap-4">
+              <span class="text-xs text-slate-500 font-semibold pt-1">02</span>
+              <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xs">Sell with accurate Islamabad valuation, Zameen Titanium Plus placement, and direct negotiation.</p>
+            </div>
+            <div class="col-span-9 md:col-span-6 md:text-center">
+              <span class="font-display font-semibold text-5xl sm:text-7xl tracking-[-0.04em] text-white">Sell</span>
+            </div>
+            <div class="col-span-3 md:col-span-2 flex justify-end">
+              <span class="row-arrow text-3xl font-light text-white/80 group-hover:text-white">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="#listings" onclick="applyPurposeFilter('rent')" class="service-row group block py-9 sm:py-12 px-2 sm:px-6 overflow-hidden">
+          <img src="./assets/img/f6_1_house_rent_01.jpg" alt="" class="row-bg-photo pointer-events-none absolute inset-0 w-full h-full object-cover" />
+          <div class="relative z-10 grid grid-cols-12 items-center gap-4">
+            <div class="col-span-12 md:col-span-4 flex items-start gap-4">
+              <span class="text-xs text-slate-500 font-semibold pt-1">03</span>
+              <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xs">Access 217 active Islamabad rentals—F-6/1 executive residences and I-8 Markaz corporate offices.</p>
+            </div>
+            <div class="col-span-9 md:col-span-6 md:text-center">
+              <span class="font-display font-semibold text-5xl sm:text-7xl tracking-[-0.04em] text-white">Rent</span>
+            </div>
+            <div class="col-span-3 md:col-span-2 flex justify-end">
+              <span class="row-arrow text-3xl font-light text-white/80 group-hover:text-white">→</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 · VIDEO TOURS, AREA CONVERTER & I-8 MARKAZ OFFICE -->
+  <section id="videos" class="py-16 sm:py-24 bg-[#F7F9FB] border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-brand">On-Site Media</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-semibold text-slate-950 mt-1">
+            Property Tours &amp; <span class="font-italic-accent font-normal text-brand-darker">Briefings</span>
+          </h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://www.tiktok.com/@propertylinks1947" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-brand text-xs font-semibold text-slate-800">TikTok (6,153) ↗</a>
+          <a href="https://www.youtube.com/@propertylinkspk" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-white border border-slate-200 hover:border-brand text-xs font-semibold text-slate-800">YouTube (464 Videos) ↗</a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <div class="relative aspect-[9/14] bg-slate-900">
+            <video class="w-full h-full object-cover" poster="./assets/img/poster_video_01.jpg" controls playsinline preload="metadata">
+              <source src="./assets/video/tiktok_top_face_led_01.mp4" type="video/mp4" />
+            </video>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-[11px] font-semibold pointer-events-none">22.4K TikTok Views</span>
+          </div>
+          <div class="p-4">
+            <h3 class="font-display text-sm font-bold text-slate-900">Islamabad Market Advisory</h3>
+            <p class="text-xs text-slate-500 mt-0.5">Direct guidance from Property Links</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <div class="relative aspect-[9/14] bg-slate-900">
+            <video class="w-full h-full object-cover" poster="./assets/img/poster_video_02.jpg" controls playsinline preload="metadata">
+              <source src="./assets/video/tiktok_top_face_led_02.mp4" type="video/mp4" />
+            </video>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900/80 text-white text-[11px] font-semibold pointer-events-none">Direct Q&amp;A</span>
+          </div>
+          <div class="p-4">
+            <h3 class="font-display text-sm font-bold text-slate-900">Sector &amp; CDA Transfer Breakdown</h3>
+            <p class="text-xs text-slate-500 mt-0.5">Local &amp; overseas buyer clarity</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+          <div class="relative aspect-[9/14] bg-slate-900">
+            <video class="w-full h-full object-cover" poster="./assets/img/poster_video_03.jpg" controls playsinline preload="metadata">
+              <source src="./assets/video/property_tour_clip_01.mp4" type="video/mp4" />
+            </video>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-brand/90 text-white text-[11px] font-semibold pointer-events-none">Walkthrough</span>
+          </div>
+          <div class="p-4">
+            <h3 class="font-display text-sm font-bold text-slate-900">On-Site Islamabad Property Tour</h3>
+            <p class="text-xs text-slate-500 mt-0.5">Real on-location walkthrough footage</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Area Converter + I-8 Markaz Office -->
+      <div id="office" class="mt-16 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-6 space-y-4">
+          <div class="flex items-center gap-3.5 pb-4 border-b border-slate-100">
+            <div class="w-12 h-12 rounded-xl bg-brand text-white font-display font-bold text-lg flex items-center justify-center shrink-0">MA</div>
+            <div>
+              <div class="font-display text-base font-bold text-slate-900">Muhammad Ali</div>
+              <div class="text-xs font-semibold text-brand">Principal &amp; CEO · Property Links Islamabad</div>
+            </div>
+          </div>
+          <div class="text-xs text-slate-600 space-y-2.5">
+            <div><strong class="text-slate-900 block">Office Address</strong>Office #10-B, Basement, Ahmed Center, I-8 Markaz, Islamabad, 44000, Pakistan</div>
+            <div><strong class="text-slate-900 block">Direct Call / WhatsApp</strong><a href="tel:+923325455261" class="text-brand font-bold text-sm hover:underline">0332-5455261</a> · Mon–Sat 9:00 AM – 9:00 PM</div>
+            <div><strong class="text-slate-900 block">Published Desk Lines &amp; Email</strong>0321-9399287 · 0307-5360488 · propertylinks461@gmail.com</div>
+            <div><strong class="text-slate-900 block">Commission Policy</strong>Rent: 1 month rent · Sale: 2% each side (1% agreement + 1% transfer)</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Area Converter -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div>
+                <h3 class="font-display text-base font-bold text-slate-900">Islamabad Area Unit Converter</h3>
+                <p class="text-xs text-slate-500">Kanal · Marla · Sq. Yards · Sq. Feet</p>
+              </div>
+              <div class="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-[11px]">
+                <button type="button" id="marlaStdBtn" onclick="setMarlaStandard(272.25)" class="px-2.5 py-1 rounded-md bg-brand text-white font-semibold">272.25</button>
+                <button type="button" id="marlaCdaBtn" onclick="setMarlaStandard(250)" class="px-2.5 py-1 rounded-md text-slate-600 font-semibold">250 CDA</button>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div>
+                <label for="convKanal" class="block text-[11px] font-semibold text-slate-500 mb-1">Kanal</label>
+                <input id="convKanal" type="number" step="any" value="1" oninput="convertFrom('kanal')" class="w-full h-10 px-3 rounded-xl border border-slate-300 text-sm font-bold text-slate-900 focus:outline-none focus:border-brand" />
+              </div>
+              <div>
+                <label for="convMarla" class="block text-[11px] font-semibold text-slate-500 mb-1">Marla</label>
+                <input id="convMarla" type="number" step="any" value="20" oninput="convertFrom('marla')" class="w-full h-10 px-3 rounded-xl border border-slate-300 text-sm font-bold text-slate-900 focus:outline-none focus:border-brand" />
+              </div>
+              <div>
+                <label for="convSqYd" class="block text-[11px] font-semibold text-slate-500 mb-1">Sq. Yd</label>
+                <input id="convSqYd" type="number" step="any" value="605" oninput="convertFrom('sqyd')" class="w-full h-10 px-3 rounded-xl border border-slate-300 text-sm font-bold text-slate-900 focus:outline-none focus:border-brand" />
+              </div>
+              <div>
+                <label for="convSqFt" class="block text-[11px] font-semibold text-slate-500 mb-1">Sq. Ft</label>
+                <input id="convSqFt" type="number" step="any" value="5445" oninput="convertFrom('sqft')" class="w-full h-10 px-3 rounded-xl border border-slate-300 text-sm font-bold text-slate-900 focus:outline-none focus:border-brand" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Real Office Photos Pair -->
+          <div class="grid grid-cols-2 gap-4">
+            <div class="rounded-2xl overflow-hidden border border-slate-200 h-44 bg-slate-100">
+              <img src="./assets/img/office_exterior_i8_01.jpg" alt="Property Links I-8 Markaz Office Exterior" class="w-full h-full object-cover" />
+            </div>
+            <div class="rounded-2xl overflow-hidden border border-slate-200 h-44 bg-slate-100">
+              <img src="./assets/img/office_interior_i8_01.jpg" alt="Property Links I-8 Markaz Office Interior" class="w-full h-full object-cover" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 · HOUSEN FRAMED BLACK ARCHITECTURAL FOOTER (Exact Image 5 Look!) -->
+  <footer class="bg-[#060709] text-white pt-16 pb-8 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <!-- Top Minimal Metadata Grid (Matching HOUSEN Image 5) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 pb-12">
+        <div class="lg:col-span-4 space-y-4">
+          <div class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-white p-1.5">
+            <img src="./assets/img/logo_trimmed.jpg" alt="Property Links Emblem" class="w-full h-full object-contain" />
+          </div>
+          <div>
+            <div class="text-[10px] font-semibold uppercase tracking-widest text-slate-500">// SHOOT US AN EMAIL</div>
+            <a href="mailto:propertylinks461@gmail.com" class="text-sm text-white hover:text-brand-soft transition-colors mt-1 block">
+              propertylinks461@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2">
+          <div class="text-[10px] font-semibold uppercase tracking-widest text-slate-500 mb-3">• NAVIGATION</div>
+          <ul class="space-y-2 text-xs text-slate-300">
+            <li><a href="#top" class="hover:text-white">Home</a></li>
+            <li><a href="#listings" class="hover:text-white">Listings</a></li>
+            <li><a href="#trust" class="hover:text-white">About</a></li>
+            <li><a href="#office" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <div class="text-[10px] font-semibold uppercase tracking-widest text-slate-500 mb-3">• PORTALS</div>
+          <ul class="space-y-2 text-xs text-slate-300">
+            <li><a href="https://www.zameen.com/agents/Islamabad/Property_Links-159462/" target="_blank" rel="noopener noreferrer" class="hover:text-white">Zameen (282) ↗</a></li>
+            <li><a href="https://markaz.pk/profile/property-links-553481" target="_blank" rel="noopener noreferrer" class="hover:text-white">Markaz.pk (51) ↗</a></li>
+            <li><a href="https://milkiyat.com/agencies/property-links" target="_blank" rel="noopener noreferrer" class="hover:text-white">Milkiyat (11) ↗</a></li>
+            <li><a href="https://www.google.com/maps/place/Property+Links/@33.6691793,73.0742939,17z/data=!3m1!4b1!4m6!3m5!1s0x38df9545630443f3:0x235e9a406090d337!8m2!3d33.6691793!4d73.0742939!16s%2Fg%2F11xdz1hg3" target="_blank" rel="noopener noreferrer" class="hover:text-white">Google Maps (4.8★) ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <div class="text-[10px] font-semibold uppercase tracking-widest text-slate-500 mb-3">• SOCIALS</div>
+          <ul class="space-y-2 text-xs text-slate-300">
+            <li><a href="https://www.tiktok.com/@propertylinks1947" target="_blank" rel="noopener noreferrer" class="hover:text-white">TikTok (@propertylinks1947) ↗</a></li>
+            <li><a href="https://www.instagram.com/propertylinks.pk" target="_blank" rel="noopener noreferrer" class="hover:text-white">Instagram (@propertylinks.pk) ↗</a></li>
+            <li><a href="https://www.facebook.com/PropertyLinks01" target="_blank" rel="noopener noreferrer" class="hover:text-white">Facebook (PropertyLinks01) ↗</a></li>
+            <li><a href="https://www.youtube.com/@propertylinkspk" target="_blank" rel="noopener noreferrer" class="hover:text-white">YouTube (@propertylinkspk) ↗</a></li>
+            <li><a href="https://www.linkedin.com/company/propertylinks" target="_blank" rel="noopener noreferrer" class="hover:text-white">LinkedIn (Property Links) ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- HOUSEN Quick WhatsApp Requirement Input Row (Image 5 Middle Bar) -->
+      <div class="py-8 flex flex-col md:flex-row md:items-end justify-between gap-5">
+        <div class="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
+          • DIRECT WHATSAPP BRIEF <span class="text-slate-600 ml-3">// RECEIVE VERIFIED ISLAMABAD OPTIONS</span>
+        </div>
+        <div class="flex items-center gap-3 w-full md:max-w-md">
+          <input
+            id="footerQuickInput"
+            type="text"
+            placeholder="Your requirement (e.g. 1 Kanal in F-8 or I-8 office)"
+            class="flex-1 bg-transparent border-b border-white/25 py-2 text-xs text-white placeholder:text-slate-500 focus:outline-none focus:border-brand-soft"
+          />
+          <button
+            type="button"
+            onclick="sendFooterBrief()"
+            class="px-5 py-2 rounded-full bg-brand-soft hover:bg-white text-slate-950 text-xs font-bold shrink-0 transition-colors"
+          >
+            Submit →
+          </button>
+        </div>
+      </div>
+
+      <!-- GIANT FRAMED WORDMARK INSIDE ARCHITECTURAL CORNER BRACKETS (Exact HOUSEN Image 5!) -->
+      <div class="bracket-box my-6 px-6 sm:px-10 py-6 sm:py-8 select-none">
+        <span class="bracket-corner top-0 left-0 border-t border-l"></span>
+        <span class="bracket-corner top-0 right-0 border-t border-r"></span>
+        <span class="bracket-corner bottom-0 left-0 border-b border-l"></span>
+        <span class="bracket-corner bottom-0 right-0 border-b border-r"></span>
+
+        <div class="font-display font-bold text-[9.6vw] leading-[0.88] tracking-[-0.045em] text-white text-center">
+          PROPERTY LINKS
+        </div>
+      </div>
+
+      <!-- Dotted Hairline Footer Bottom Bar (Exact HOUSEN Image 5) -->
+      <div class="mt-6 pt-5 border-t border-dotted border-white/20 flex flex-col sm:flex-row justify-between gap-2 text-[10px] uppercase tracking-widest text-slate-500">
+        <span>© 2026 PROPERTY LINKS ISLAMABAD // ALL RIGHTS RESERVED</span>
+        <span>I-8 MARKAZ · AHMED CENTER · 0332-5455261</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROPERTY DETAIL MODAL -->
+  <div id="propertyModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
+    <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 z-10 bg-white border-b border-slate-200 px-5 py-4 flex items-center justify-between gap-4">
+        <div class="min-w-0">
+          <div id="modalBadgeRow" class="flex flex-wrap gap-1.5 mb-1"></div>
+          <h3 id="modalTitle" class="font-display text-lg sm:text-xl font-bold text-slate-900 truncate"></h3>
+        </div>
+        <button type="button" onclick="closePropertyModal()" class="w-9 h-9 rounded-full border border-slate-200 hover:bg-slate-100 text-slate-600 shrink-0">✕</button>
+      </div>
+      <div class="p-5 sm:p-6 space-y-5">
+        <div>
+          <div class="rounded-xl overflow-hidden bg-slate-100 aspect-[16/10]">
+            <img id="modalMainImg" src="" alt="" class="w-full h-full object-cover" />
+          </div>
+          <div id="modalThumbs" class="mt-3 flex gap-2.5 overflow-x-auto pb-1"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-start">
+          <div class="md:col-span-7 space-y-3">
+            <div id="modalPrice" class="font-display text-2xl sm:text-3xl font-extrabold text-brand-darker"></div>
+            <div id="modalSector" class="text-sm text-slate-500"></div>
+            <p id="modalDesc" class="text-sm text-slate-700 leading-relaxed"></p>
+            <div id="modalSpecsGrid" class="grid grid-cols-2 gap-3 pt-1"></div>
+          </div>
+          <div class="md:col-span-5 bg-[#F7F9FB] rounded-xl border border-slate-200 p-4 space-y-3">
+            <div class="text-xs text-slate-600">
+              <div class="font-bold text-slate-900">Principal Muhammad Ali</div>
+              <div id="modalCommissionText" class="mt-1"></div>
+            </div>
+            <a id="modalWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="w-full h-11 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-sm flex items-center justify-center transition-colors">Inquire on WhatsApp</a>
+            <a href="tel:+923325455261" class="w-full h-10 rounded-xl bg-brand hover:bg-brand-dark text-white font-semibold text-sm flex items-center justify-center transition-colors">Call 0332-5455261</a>
+            <a id="modalSourceBtn" href="#" target="_blank" rel="noopener noreferrer" class="w-full h-9 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 font-semibold text-xs flex items-center justify-center transition-colors">View Original Listing ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SHORTLIST DRAWER -->
+  <div id="shortlistDrawer" class="hidden fixed inset-0 z-50 bg-slate-950/55 flex justify-end">
+    <div class="bg-white w-full max-w-md h-full shadow-2xl flex flex-col">
+      <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
+        <div>
+          <h3 class="font-display text-lg font-bold text-slate-900">Saved Properties</h3>
+          <p class="text-xs text-slate-500">Send your shortlist to Muhammad Ali</p>
+        </div>
+        <button type="button" onclick="closeShortlistDrawer()" class="w-8 h-8 rounded-full border border-slate-200 hover:bg-slate-100 text-slate-600">✕</button>
+      </div>
+      <div id="shortlistItems" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+      <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-2">
+        <a id="shortlistWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="w-full h-11 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-sm flex items-center justify-center">Send Shortlist on WhatsApp</a>
+        <button type="button" onclick="clearShortlist()" class="w-full text-xs font-semibold text-slate-500 hover:text-slate-800 py-1">Clear Saved</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const LISTINGS = [
+      {
+        id: 0,
+        title: "2 Kanal Designer House",
+        sector: "F-8/2, Islamabad",
+        category: "sale",
+        segment: "residential",
+        priceLabel: "PKR 70 Cr",
+        priceNumeric: 700000000,
+        area: "2 Kanal",
+        specs: "7 Bed | 7 Bath | 1,000 sq yd",
+        badge: "CDA Transfer",
+        commissionNote: "1% agency fee at transfer per flagship listing.",
+        description: "Brand-new designer triple-storey residence in Sector F-8/2 with CDA transfer, solar panel system, private lawn, and elevator installed.",
+        sourceUrl: "https://www.zameen.com/Property/islamabad_f-8_for_sale_1000_sqyrd_brand_new_designer_triple_storey_cda_transfer_f_8_2-54513389-166-1.html",
+        images: [
+          "./assets/img/f8_2_70cr_01.webp",
+          "./assets/img/f8_2_70cr_gallery_01.webp",
+          "./assets/img/f8_2_70cr_gallery_03.webp",
+          "./assets/img/f8_2_70cr_gallery_06.webp"
+        ],
+        cropZameen: false
+      },
+      {
+        id: 1,
+        title: "4-Side Corner Plaza",
+        sector: "G-7 (Alvi Auction), Islamabad",
+        category: "sale",
+        segment: "commercial",
+        priceLabel: "PKR 25 Cr",
+        priceNumeric: 250000000,
+        area: "1,440 sq ft",
+        specs: "4-Side Corner | 48×30 ft | CDA",
+        badge: "Commercial",
+        commissionNote: "2% sale commission (1% agreement + 1% transfer).",
+        description: "Four-side corner double-storey commercial building with CDA transfer, ground + first floor hall, possession ready, and generous car parking.",
+        sourceUrl: "https://www.zameen.com/Property/islamabad_g-7_ideally_located_4_sided_corner_48x30_double-storey_building_available_for_sale_in_g-7_alvi_auction-53936851-563-3.html",
+        images: ["./assets/img/g7_25cr_01.webp", "./assets/img/g7_25cr_gallery_02.webp"],
+        cropZameen: false
+      },
+      {
+        id: 2,
+        title: "Mall of Islamabad Apt",
+        sector: "Blue Area · Jinnah Ave",
+        category: "sale",
+        segment: "residential",
+        priceLabel: "PKR 14.5 Cr",
+        priceNumeric: 145000000,
+        area: "3,444 sq ft",
+        specs: "3 Bed | Margalla View | 3,444 sq ft",
+        badge: "Blue Area",
+        commissionNote: "2% sale commission (1% agreement + 1% transfer).",
+        description: "Brand-new 3-bedroom luxury residence inside Mall of Islamabad on Jinnah Avenue with direct Margalla Hills views.",
+        sourceUrl: "https://www.zameen.com/Property/blue_area_mall_of_islamabad_for_sale_3444_sqft_brand_new_3_beds_apartment_jinnah_avenue_margalla_view_mall_of_islamabad-54065766-17132-1.html",
+        images: ["./assets/img/moi_14_5cr_01.webp", "./assets/img/moi_14_5cr_gallery_02.webp"],
+        cropZameen: false
+      },
+      {
+        id: 3,
+        title: "Furnished 5-Bed Residence",
+        sector: "F-6/1, Islamabad",
+        category: "rent",
+        segment: "residential",
+        priceLabel: "PKR 15.74 L/mo",
+        priceNumeric: 1574000,
+        area: "4,797 sq ft",
+        specs: "5 Bed | 5 Bath | Furnished & Gym",
+        badge: "Executive Rent",
+        commissionNote: "Standard 1 month rent agency commission.",
+        description: "Designer-furnished triple-storey house featuring basement hall, private gym, lawn, and parking. Also quoted at USD 5,700/mo final.",
+        sourceUrl: "https://milkiyat.com/property/islamabad/house-for-rent-in-f-6-islamabad-21431",
+        images: ["./assets/img/f6_1_house_rent_01.jpg"],
+        cropZameen: false
+      },
+      {
+        id: 4,
+        title: "8-Marla Margalla Home",
+        sector: "D-12/4, Islamabad",
+        category: "sale",
+        segment: "residential",
+        priceLabel: "PKR 9.75 Cr",
+        priceNumeric: 97500000,
+        area: "8 Marla",
+        specs: "5 Bed | 30×60 | Margalla View",
+        badge: "Margalla Facing",
+        commissionNote: "2% sale commission (1% agreement + 1% transfer).",
+        description: "Modern double-storey designer house in D-12/4 facing the Margalla Hills with architectural fountain and open-sky terrace.",
+        sourceUrl: "https://www.zameen.com/s/8-marla-houses-for-sale-in-d12-islamabad/",
+        images: ["./assets/img/d12_4_house_01.jpg"],
+        cropZameen: true
+      },
+      {
+        id: 5,
+        title: "8-Marla Solar Residence",
+        sector: "D-12/1, Islamabad",
+        category: "sale",
+        segment: "residential",
+        priceLabel: "PKR 9.50 Cr",
+        priceNumeric: 95000000,
+        area: "8 Marla",
+        specs: "8 Bed | Solar Installed | CDA",
+        badge: "Solar Ready",
+        commissionNote: "2% sale commission (1% agreement + 1% transfer).",
+        description: "Brand-new triple-storey designer residence in D-12/1 with Murree-facing elevation, CDA transfer, and solar system installed.",
+        sourceUrl: "https://www.zameen.com/s/8-marla-houses-for-sale-in-d12-islamabad/",
+        images: ["./assets/img/d12_1_designer_house_01.jpg"],
+        cropZameen: true
+      },
+      {
+        id: 6,
+        title: "Roundabout Corporate Suite",
+        sector: "I-8 Markaz, Islamabad",
+        category: "rent",
+        segment: "commercial",
+        priceLabel: "PKR 3.90 L/mo",
+        priceNumeric: 390000,
+        area: "1,085 sq ft",
+        specs: "1,085 sq ft | Main Roundabout",
+        badge: "Corporate Office",
+        commissionNote: "Standard 1 month rent agency commission.",
+        description: "Prime main roundabout commercial office in a brand-new I-8 Markaz building suited for IT, consulting, or corporate teams.",
+        sourceUrl: "https://www.zameen.com/Rentals_Offices/Islamabad_I_8_Markaz-3445-1.html",
+        images: ["./assets/img/i8_office_1085sqft_01.jpg"],
+        cropZameen: true
+      },
+      {
+        id: 7,
+        title: "IT / NGO Office Suite",
+        sector: "I-8 Markaz, Islamabad",
+        category: "rent",
+        segment: "commercial",
+        priceLabel: "PKR 3.00 L/mo",
+        priceNumeric: 300000,
+        area: "836 sq ft",
+        specs: "836 sq ft | Corporate Building",
+        badge: "IT / NGO Ready",
+        commissionNote: "Standard 1 month rent agency commission.",
+        description: "Corporate-grade office space on the main I-8 Markaz roundabout suited for NGOs, software houses, telecom, and multinational teams.",
+        sourceUrl: "https://www.zameen.com/Rentals_Offices/Islamabad_I_8_Markaz-3445-1.html",
+        images: ["./assets/img/i8_office_836sqft_01.jpg"],
+        cropZameen: true
+      },
+      {
+        id: 8,
+        title: "3-Room Commercial Office",
+        sector: "I-8 Markaz, Islamabad",
+        category: "rent",
+        segment: "commercial",
+        priceLabel: "PKR 1.30 L/mo",
+        priceNumeric: 130000,
+        area: "1,100 sq ft",
+        specs: "3 Rooms | 1 Hall | 2 Baths",
+        badge: "Value Office",
+        commissionNote: "2 months security + 2 months advance + 1 month commission.",
+        description: "Marble-floored commercial suite with 3 rooms, 1 hall, 2 baths, and kitchen in I-8 Markaz.",
+        sourceUrl: "https://www.zameen.com/Property/i_8_i-8_markaz_property_links_offer_1100_sqft_office_availabel_for_rent_in_i-8_markaz_islamabad-54322850-3445-4.html",
+        images: ["./assets/img/i8_office_1100sqft_01.jpg"],
+        cropZameen: true
+      }
+    ];
+
+    const INSIGHTS = [
+      { id: 0, img: "./assets/img/f8_2_70cr_gallery_03.webp", title: "Sector F-8/2 · 2 Kanal Designer Residence (PKR 70 Cr)", desc: "CDA-transfer luxury triple-storey residence featuring solar system, private elevator, and 7 designer bedrooms." },
+      { id: 2, img: "./assets/img/moi_14_5cr_01.webp", title: "Blue Area · Mall of Islamabad 3-Bed (PKR 14.5 Cr)", desc: "3,444 sq ft brand-new residence on Jinnah Avenue with panoramic Margalla Hills views." },
+      { id: 1, img: "./assets/img/g7_25cr_01.webp", title: "Sector G-7 · 4-Side Corner Plaza (PKR 25 Cr)", desc: "Possession-ready double-storey commercial building with wide parking and CDA transfer." },
+      { id: 3, img: "./assets/img/f6_1_house_rent_01.jpg", title: "Sector F-6/1 · Executive Furnished House (PKR 15.74 L/mo)", desc: "4,797 sq ft diplomatic-grade furnished triple-storey residence with private gym and lawn." },
+      { id: 4, img: "./assets/img/d12_4_house_01.jpg", title: "Sector D-12/4 · Margalla-Facing 8-Marla (PKR 9.75 Cr)", desc: "Modern double-storey home facing the Margalla Hills with open-sky terrace and fountain." }
+    ];
+
+    const VERBATIM_REVIEWS = [
+      { author: "Mohsin Chaudhary", text: "“Professional and friendly approach. Smooth and transparent dealing, great experience…”" },
+      { author: "Waseem Yaqoob", text: "“Best Property Consultant in town”" },
+      { author: "Ahmed Raza", text: "“Highly recommended”" },
+      { author: "Riaz Ahmad", text: "“Excellent service!”" }
+    ];
+
+    let state = {
+      purpose: "all",
+      keyword: "",
+      sort: "featured",
+      shortlist: [],
+      marlaSqFt: 272.25,
+      insightIdx: 0,
+      reviewIdx: 0
+    };
+
+    function buildWhatsAppUrl(msg) {
+      return "https://wa.me/923325455261?text=" + encodeURIComponent(msg);
+    }
+
+    // 0. PAGE 1: FAISAL MOSQUE DEPTH HERO ("PROPERTY LINKS ISLAMABAD" GLIDES DOWN BEHIND PILLARS) -> WINDOW TRANSITION + 4 CARDS
+    const skylineSection = document.getElementById("top");
+    const skylineFrame = document.getElementById("skylineFrame");
+    const faisalBgImg = document.getElementById("faisalBgImg");
+    const skylineHeadline = document.getElementById("skylineHeadline");
+    const skylineSilhouettes = document.getElementById("skylineSilhouettes");
+    const skylineMetaRow = document.getElementById("skylineMetaRow");
+    const windowMullions = document.getElementById("windowMullions");
+    const skylineScrollHint = document.getElementById("skylineScrollHint");
+    const floatTL = document.getElementById("floatCardTL");
+    const floatBL = document.getElementById("floatCardBL");
+    const floatTR = document.getElementById("floatCardTR");
+    const floatBR = document.getElementById("floatCardBR");
+
+    function updateSkylineIntro() {
+      if (!skylineSection) return;
+      const rect = skylineSection.getBoundingClientRect();
+      const scrollable = Math.max(1, skylineSection.offsetHeight - window.innerHeight);
+      const p = Math.min(1, Math.max(0, -rect.top / scrollable));
+
+      if (skylineScrollHint) skylineScrollHint.style.opacity = p > 0.04 ? "0" : "1";
+
+      // Keep background & foreground Faisal Mosque pillar cutout 100% locked together
+      const mosqueZoom = `scale(${(1 + p * 0.06).toFixed(4)})`;
+      if (faisalBgImg) faisalBgImg.style.transform = mosqueZoom;
+      if (skylineSilhouettes) skylineSilhouettes.style.transform = mosqueZoom;
+
+      // Phase 1 (0 -> 0.40): "PROPERTY LINKS ISLAMABAD" glides smoothly DOWN behind the pillars & mosque roof (no logo added!)
+      const titleDrop = Math.min(1, Math.max(0, p / 0.48));
+      if (skylineHeadline) {
+        const dropY = titleDrop * 240; // sinks down cleanly behind the Faisal Mosque roof & pillars
+        const dropOp = Math.max(0, 1 - Math.max(0, (titleDrop - 0.55) / 0.45));
+        skylineHeadline.style.opacity = dropOp.toFixed(3);
+        skylineHeadline.style.transform = `translate3d(0, ${dropY.toFixed(1)}px, 0)`;
+      }
+      if (skylineMetaRow) {
+        skylineMetaRow.style.opacity = (1 - Math.min(1, p / 0.24)).toFixed(3);
+      }
+
+      // Phase 2 (0.28 -> 0.74): Viewport pulls back cleanly into panoramic window frame (door/window transition)
+      const pull = Math.min(1, Math.max(0, (p - 0.12) / 0.64));
+      const frameScale = 1 - pull * 0.28; // 1.0 -> 0.72
+      const frameRadius = pull * 22;
+      if (skylineFrame) {
+        skylineFrame.style.transform = `scale(${frameScale.toFixed(3)})`;
+        skylineFrame.style.borderRadius = `${frameRadius.toFixed(1)}px`;
+      }
+      if (windowMullions) {
+        windowMullions.style.opacity = Math.min(1, pull * 1.2).toFixed(3);
+      }
+
+      // Phase 3 (0.40 -> 0.80): 4 real Property Links cards glide in cleanly before Page 2 opens
+      const cardProg = Math.min(1, Math.max(0, (p - 0.24) / 0.50));
+      const slideOffset = (1 - cardProg) * 120;
+      if (floatTL) { floatTL.style.opacity = cardProg.toFixed(3); floatTL.style.transform = `translate3d(${-slideOffset}px, 0, 0)`; }
+      if (floatBL) { floatBL.style.opacity = cardProg.toFixed(3); floatBL.style.transform = `translate3d(${-slideOffset * 1.15}px, 0, 0)`; }
+      if (floatTR) { floatTR.style.opacity = cardProg.toFixed(3); floatTR.style.transform = `translate3d(${slideOffset}px, 0, 0)`; }
+      if (floatBR) { floatBR.style.opacity = cardProg.toFixed(3); floatBR.style.transform = `translate3d(${slideOffset * 1.15}px, 0, 0)`; }
+    }
+
+    // 1. PAGE 2: SCROLL-DRIVEN CLOUD + PHOTO-MASKED LOGO PORTAL
+    const heroSection = document.getElementById("cloudPortal");
+    const phaseA = document.getElementById("heroPhaseA");
+    const houseCard = document.getElementById("heroHouseCard");
+    const logoMaskStage = document.getElementById("heroLogoMaskStage");
+    const cloudLeft = document.getElementById("cloudBankLeft");
+    const cloudRight = document.getElementById("cloudBankRight");
+    const scrollHint = document.getElementById("scrollHint");
+
+    let rafLock = false;
+    function updateHeroPortal() {
+      updateSkylineIntro();
+      const rect = heroSection.getBoundingClientRect();
+      const scrollable = Math.max(1, heroSection.offsetHeight - window.innerHeight);
+      const p = Math.min(1, Math.max(0, -rect.top / scrollable));
+
+      if (scrollHint) scrollHint.style.opacity = p > 0.04 ? "0" : "1";
+
+      const phaseAOut = Math.min(1, Math.max(0, (p - 0.05) / 0.32));
+      if (phaseA) {
+        phaseA.style.opacity = (1 - phaseAOut).toFixed(3);
+        phaseA.style.transform = `translate3d(0, ${-phaseAOut * 55}px, 0) scale(${(1 + phaseAOut * 0.08).toFixed(3)})`;
+      }
+      if (houseCard) {
+        houseCard.style.transform = `scale(${(1 + phaseAOut * 0.14).toFixed(3)})`;
+      }
+
+      const cloudClose = p < 0.6 ? p / 0.6 : 1 - (p - 0.6) / 0.4;
+      const shiftX = (1 - cloudClose) * 18;
+      if (cloudLeft) cloudLeft.style.transform = `translate3d(${-shiftX}vw, ${p * -24}px, 0)`;
+      if (cloudRight) cloudRight.style.transform = `translate3d(${shiftX}vw, ${p * -18}px, 0)`;
+
+      let logoOp = 0;
+      let logoScale = 0.86;
+      if (p >= 0.22 && p <= 0.75) {
+        logoOp = Math.min(1, (p - 0.22) / 0.28);
+        logoScale = 0.86 + Math.min(1, (p - 0.22) / 0.45) * 0.20;
+      } else if (p > 0.75) {
+        const z = (p - 0.75) / 0.25;
+        logoOp = Math.max(0, 1 - z * 1.15);
+        logoScale = 1.06 + z * 1.15;
+      }
+      if (logoMaskStage) {
+        logoMaskStage.style.opacity = logoOp.toFixed(3);
+        logoMaskStage.style.transform = `scale(${logoScale.toFixed(3)})`;
+      }
+      rafLock = false;
+    }
+
+    window.addEventListener("scroll", () => {
+      if (!rafLock) {
+        window.requestAnimationFrame(updateHeroPortal);
+        rafLock = true;
+      }
+    }, { passive: true });
+    updateHeroPortal();
+
+    // 2. HOUSEN FULL-BLEED OVERLAY PROPERTY CARDS
+    function renderListings() {
+      let items = LISTINGS.filter(item => {
+        if (state.purpose === "sale" && item.category !== "sale") return false;
+        if (state.purpose === "rent" && item.category !== "rent") return false;
+        if (state.purpose === "commercial" && item.segment !== "commercial") return false;
+        if (state.keyword.trim()) {
+          const q = state.keyword.trim().toLowerCase();
+          const blob = `${item.title} ${item.sector} ${item.area} ${item.specs} ${item.badge} ${item.description}`.toLowerCase();
+          if (!blob.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (state.sort === "price_desc") items = [...items].sort((a, b) => b.priceNumeric - a.priceNumeric);
+      if (state.sort === "price_asc") items = [...items].sort((a, b) => a.priceNumeric - b.priceNumeric);
+
+      document.getElementById("resultCount").textContent = items.length;
+      const grid = document.getElementById("listingsGrid");
+      const empty = document.getElementById("emptyState");
+      if (items.length === 0) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+      empty.classList.add("hidden");
+
+      grid.innerHTML = items.map((item, idx) => {
+        const isSaved = state.shortlist.includes(item.id);
+        const imgClass = item.cropZameen ? "w-full h-full crop-zameen" : "w-full h-full object-cover";
+        const floatDelay = ((idx % 3) * 1.4).toFixed(1);
+        const enterDelay = (idx * 0.08).toFixed(2);
+        return `
+          <div class="listing-float-wrap" style="animation-delay: ${floatDelay}s;">
+          <article
+            onclick="openPropertyModal(${item.id})"
+            style="animation-delay: ${enterDelay}s;"
+            class="housen-prop-card listing-card-anim group relative rounded-[22px] overflow-hidden aspect-[4/4.3] bg-slate-900 cursor-pointer"
+          >
+            <img src="${item.images[0]}" alt="${item.title}" class="${imgClass} listing-kb-img transition-transform duration-700" style="animation-delay: ${floatDelay}s;" />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent"></div>
+
+            <!-- Top Controls -->
+            <div class="absolute top-4 inset-x-4 flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded-full bg-white/90 text-slate-950 text-[10px] font-bold uppercase tracking-wide">${item.badge}</span>
+              <button
+                type="button"
+                onclick="event.stopPropagation(); toggleShortlist(${item.id});"
+                class="w-8 h-8 rounded-full bg-white/90 flex items-center justify-center shadow-sm ${isSaved ? 'text-rose-600' : 'text-slate-500 hover:text-rose-500'}"
+                title="Save listing"
+              >
+                ${isSaved ? '♥' : '♡'}
+              </button>
+            </div>
+
+            <!-- HOUSEN Bottom Overlay Info (Image 2 Style) -->
+            <div class="absolute inset-x-5 bottom-5 text-white">
+              <div class="flex items-baseline justify-between gap-2">
+                <h3 class="font-display text-lg font-semibold leading-snug truncate">${item.title}</h3>
+                <span class="font-display text-base font-bold text-brand-soft shrink-0">${item.priceLabel}</span>
+              </div>
+              <div class="mt-2 pt-2 border-t border-white/20 text-[11px] text-white/85 font-medium">
+                ${item.specs}
+              </div>
+              <div class="mt-1.5 flex items-center gap-1 text-[11px] text-white/70">
+                <span>◎</span>
+                <span class="truncate">${item.sector}</span>
+              </div>
+            </div>
+          </article>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function applyPurposeFilter(p) {
+      state.purpose = p;
+      document.querySelectorAll(".filter-pill").forEach(btn => {
+        const active = btn.dataset.filter === p;
+        btn.className = active
+          ? "filter-pill px-4 py-2 rounded-full text-xs font-semibold bg-brand text-white transition-all"
+          : "filter-pill px-4 py-2 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-brand-soft hover:text-brand-darker transition-all";
+      });
+      renderListings();
+    }
+
+    document.querySelectorAll(".filter-pill").forEach(btn => {
+      btn.addEventListener("click", () => applyPurposeFilter(btn.dataset.filter));
+    });
+    document.getElementById("keywordInput").addEventListener("input", e => { state.keyword = e.target.value; renderListings(); });
+    document.getElementById("sortSelect").addEventListener("change", e => { state.sort = e.target.value; renderListings(); });
+    function resetFilters() {
+      state.keyword = "";
+      state.sort = "featured";
+      document.getElementById("keywordInput").value = "";
+      document.getElementById("sortSelect").value = "featured";
+      applyPurposeFilter("all");
+    }
+
+    // 3. HOUSEN "SMART REAL ESTATE INSIGHTS" CAROUSEL (Image 4)
+    function renderInsight(idx) {
+      state.insightIdx = (idx + INSIGHTS.length) % INSIGHTS.length;
+      const cur = INSIGHTS[state.insightIdx];
+      document.getElementById("insightMainImg").src = cur.img;
+      document.getElementById("insightSlideTitle").textContent = cur.title;
+      document.getElementById("insightSlideDesc").textContent = cur.desc;
+      document.getElementById("insightCounter").textContent = `${state.insightIdx + 1}/${INSIGHTS.length}`;
+      document.getElementById("insightOpenBtn").setAttribute("onclick", `openPropertyModal(${cur.id})`);
+
+      const next1 = INSIGHTS[(state.insightIdx + 1) % INSIGHTS.length];
+      const next2 = INSIGHTS[(state.insightIdx + 2) % INSIGHTS.length];
+      document.getElementById("insightThumbs").innerHTML = [next1, next2].map((item, offset) => {
+        const targetIdx = (state.insightIdx + 1 + offset) % INSIGHTS.length;
+        return `
+          <button
+            type="button"
+            onclick="renderInsight(${targetIdx})"
+            class="group relative w-36 sm:w-44 h-24 sm:h-28 rounded-2xl overflow-hidden border-2 border-white/40 hover:border-white shrink-0 shadow-lg transition-all"
+          >
+            <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          </button>
+        `;
+      }).join("");
+    }
+    function stepInsight(delta) { renderInsight(state.insightIdx + delta); }
+
+    // 4. DYNAMIC AUTO-ADVANCING REVIEWS + CONTINUOUS GLIDING MARQUEE
+    let reviewElapsed = 0;
+    const REVIEW_INTERVAL_MS = 4600;
+    let reviewPaused = false;
+
+    function buildReviewMarquee() {
+      const track = document.getElementById("reviewMarqueeTrack");
+      if (!track) return;
+      const doubled = [...VERBATIM_REVIEWS, ...VERBATIM_REVIEWS];
+      track.innerHTML = doubled.map((r, i) => {
+        const realIdx = i % VERBATIM_REVIEWS.length;
+        const snippet = r.text.length > 92 ? r.text.slice(0, 90) + "…" : r.text;
+        return `
+          <button
+            type="button"
+            onclick="renderReview(${realIdx}, true)"
+            class="shrink-0 w-[300px] sm:w-[340px] text-left bg-white hover:bg-[#F4F7FA] border border-slate-200 hover:border-brand/50 rounded-xl px-4 py-3.5 shadow-xs transition-all duration-300 hover:-translate-y-1 cursor-pointer"
+          >
+            <div class="flex items-center justify-between text-[11px] mb-1.5">
+              <span class="font-bold text-slate-900">${r.author}</span>
+              <span class="text-amber-500 tracking-tighter">★★★★★</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed line-clamp-2">${snippet}</p>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderReview(idx, animate = false) {
+      state.reviewIdx = (idx + VERBATIM_REVIEWS.length) % VERBATIM_REVIEWS.length;
+      reviewElapsed = 0;
+      const bar = document.getElementById("reviewProgressBar");
+      if (bar) bar.style.width = "0%";
+      const r = VERBATIM_REVIEWS[state.reviewIdx];
+      const swapWrap = document.getElementById("reviewSwapWrap");
+
+      const applyText = () => {
+        document.getElementById("activeReviewText").textContent = r.text;
+        document.getElementById("activeReviewAuthor").textContent = r.author;
+        document.getElementById("reviewCounter").textContent = `${state.reviewIdx + 1} / ${VERBATIM_REVIEWS.length}`;
+      };
+
+      if (animate && swapWrap) {
+        swapWrap.classList.add("review-fade-out");
+        setTimeout(() => {
+          applyText();
+          swapWrap.classList.remove("review-fade-out");
+        }, 210);
+      } else {
+        applyText();
+      }
+    }
+    function stepReview(delta) { renderReview(state.reviewIdx + delta, true); }
+
+    buildReviewMarquee();
+    const spotlightCard = document.getElementById("reviewSpotlightCard");
+    if (spotlightCard) {
+      spotlightCard.addEventListener("mouseenter", () => { reviewPaused = true; });
+      spotlightCard.addEventListener("mouseleave", () => { reviewPaused = false; });
+    }
+    setInterval(() => {
+      if (reviewPaused) return;
+      reviewElapsed += 100;
+      const bar = document.getElementById("reviewProgressBar");
+      if (bar) bar.style.width = `${Math.min(100, (reviewElapsed / REVIEW_INTERVAL_MS) * 100)}%`;
+      if (reviewElapsed >= REVIEW_INTERVAL_MS) {
+        renderReview(state.reviewIdx + 1, true);
+      }
+    }, 100);
+
+    // 5. MODAL & SHORTLIST
+    function openPropertyModal(id) {
+      const item = LISTINGS.find(x => x.id === id);
+      if (!item) return;
+      document.getElementById("modalTitle").textContent = item.title;
+      document.getElementById("modalPrice").textContent = item.priceLabel;
+      document.getElementById("modalSector").textContent = item.sector;
+      document.getElementById("modalDesc").textContent = item.description;
+      document.getElementById("modalCommissionText").textContent = item.commissionNote;
+      const purposeStyle = item.category === "sale" ? "bg-brand text-white" : "bg-emerald-700 text-white";
+      document.getElementById("modalBadgeRow").innerHTML = `
+        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase ${purposeStyle}">${item.category === "sale" ? "For Sale" : "For Rent"}</span>
+        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-brand-tint text-brand-dark">${item.badge}</span>
+      `;
+      document.getElementById("modalSpecsGrid").innerHTML = `
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><div class="text-[10px] uppercase text-slate-400 font-semibold">Area</div><div class="text-xs font-bold text-slate-900 mt-0.5">${item.area}</div></div>
+        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200"><div class="text-[10px] uppercase text-slate-400 font-semibold">Specs</div><div class="text-xs font-bold text-slate-900 mt-0.5">${item.specs}</div></div>
+      `;
+      document.getElementById("modalMainImg").src = item.images[0];
+      document.getElementById("modalThumbs").innerHTML = item.images.length > 1
+        ? item.images.map((src, i) => `<button type="button" onclick="document.getElementById('modalMainImg').src='${src}'" class="w-20 h-14 rounded-lg overflow-hidden border-2 border-slate-200 hover:border-brand shrink-0"><img src="${src}" alt="Photo ${i+1}" class="w-full h-full object-cover" /></button>`).join("")
+        : "";
+      document.getElementById("modalWaBtn").href = buildWhatsAppUrl(`Assalam-o-Alaikum Muhammad Ali, I would like full details for "${item.title}" in ${item.sector} (${item.priceLabel}).`);
+      document.getElementById("modalSourceBtn").href = item.sourceUrl;
+      document.getElementById("propertyModal").classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    }
+    function closePropertyModal() { document.getElementById("propertyModal").classList.add("hidden"); document.body.style.overflow = ""; }
+
+    function toggleShortlist(id) {
+      state.shortlist = state.shortlist.includes(id)
+        ? state.shortlist.filter(x => x !== id)
+        : [...state.shortlist, id];
+      document.getElementById("shortlistCountBadge").textContent = state.shortlist.length;
+      renderListings();
+      renderShortlistDrawer();
+    }
+
+    function renderShortlistDrawer() {
+      const wrap = document.getElementById("shortlistItems");
+      const waBtn = document.getElementById("shortlistWaBtn");
+      if (state.shortlist.length === 0) {
+        wrap.innerHTML = `<div class="text-center py-12 text-sm text-slate-500">No properties saved yet. Tap the heart icon on any card.</div>`;
+        waBtn.href = buildWhatsAppUrl("Assalam-o-Alaikum Muhammad Ali, please share your latest verified Islamabad properties.");
+        return;
+      }
+      const saved = state.shortlist.map(id => LISTINGS.find(x => x.id === id)).filter(Boolean);
+      wrap.innerHTML = saved.map(item => `
+        <div class="p-3 rounded-xl border border-slate-200 flex items-center gap-3">
+          <img src="${item.images[0]}" alt="${item.title}" class="w-16 h-14 rounded-lg object-cover shrink-0" />
+          <div class="min-w-0 flex-1">
+            <div class="text-xs font-bold text-brand-darker">${item.priceLabel}</div>
+            <div class="text-xs font-semibold text-slate-900 truncate">${item.title}</div>
+            <div class="text-[11px] text-slate-400 truncate">${item.sector}</div>
+          </div>
+          <button type="button" onclick="toggleShortlist(${item.id})" class="text-xs text-slate-400 hover:text-rose-600 px-1.5">✕</button>
+        </div>
+      `).join("");
+      const summary = saved.map((s, i) => `${i + 1}. ${s.title} (${s.sector} — ${s.priceLabel})`).join("\n");
+      waBtn.href = buildWhatsAppUrl(`Assalam-o-Alaikum Muhammad Ali, here is my saved shortlist from Property Links:\n${summary}`);
+    }
+
+    document.getElementById("shortlistToggleBtn").addEventListener("click", () => {
+      renderShortlistDrawer();
+      document.getElementById("shortlistDrawer").classList.remove("hidden");
+    });
+    function closeShortlistDrawer() { document.getElementById("shortlistDrawer").classList.add("hidden"); }
+    function clearShortlist() {
+      state.shortlist = [];
+      document.getElementById("shortlistCountBadge").textContent = "0";
+      renderListings();
+      renderShortlistDrawer();
+    }
+
+    // 6. AREA CONVERTER & FOOTER WHATSAPP SUBMIT
+    function formatNum(n) { return Number.isFinite(n) ? Number(n.toFixed(2)) : ""; }
+    function setMarlaStandard(sqft) {
+      state.marlaSqFt = sqft;
+      document.getElementById("marlaStdBtn").className = sqft === 272.25 ? "px-2.5 py-1 rounded-md bg-brand text-white font-semibold" : "px-2.5 py-1 rounded-md text-slate-600 font-semibold";
+      document.getElementById("marlaCdaBtn").className = sqft === 250 ? "px-2.5 py-1 rounded-md bg-brand text-white font-semibold" : "px-2.5 py-1 rounded-md text-slate-600 font-semibold";
+      convertFrom("kanal");
+    }
+    function convertFrom(source) {
+      const kEl = document.getElementById("convKanal");
+      const mEl = document.getElementById("convMarla");
+      const yEl = document.getElementById("convSqYd");
+      const fEl = document.getElementById("convSqFt");
+      let sqft = 0;
+      if (source === "kanal") sqft = (parseFloat(kEl.value) || 0) * 20 * state.marlaSqFt;
+      if (source === "marla") sqft = (parseFloat(mEl.value) || 0) * state.marlaSqFt;
+      if (source === "sqyd") sqft = (parseFloat(yEl.value) || 0) * 9;
+      if (source === "sqft") sqft = parseFloat(fEl.value) || 0;
+      if (source !== "kanal") kEl.value = formatNum(sqft / (20 * state.marlaSqFt));
+      if (source !== "marla") mEl.value = formatNum(sqft / state.marlaSqFt);
+      if (source !== "sqyd") yEl.value = formatNum(sqft / 9);
+      if (source !== "sqft") fEl.value = formatNum(sqft);
+    }
+
+    function sendFooterBrief() {
+      const val = document.getElementById("footerQuickInput").value.trim() || "verified Islamabad property options";
+      window.open(buildWhatsAppUrl(`Assalam-o-Alaikum Muhammad Ali, I am reaching out via Property Links Islamabad regarding: ${val}`), "_blank", "noopener,noreferrer");
+    }
+
+    const mobileMenu = document.getElementById("mobileMenu");
+    document.getElementById("mobileMenuBtn").addEventListener("click", () => mobileMenu.classList.toggle("hidden"));
+    function closeMobileMenu() { mobileMenu.classList.add("hidden"); }
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") { closePropertyModal(); closeShortlistDrawer(); }
+    });
+
+    // Init
+    renderListings();
+    renderInsight(0);
+    renderReview(0);
+  </script>
+</body>
+</html>
